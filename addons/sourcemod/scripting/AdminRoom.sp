@@ -48,7 +48,7 @@ public Plugin myinfo =
 	name = "Admin Room",
 	author = "IT-KILLER, BotoX, maxime1907, .Rushaway",
 	description = "Teleport to admin rooms, change stages, and vote to replay a stage.",
-	version = "2.3.2",
+	version = "2.3.3",
 	url = ""
 };
 
@@ -262,7 +262,7 @@ stock bool FireActions(ArrayList cActions, int client, const char[] sContextName
 		while((entity = FindEntityByTargetname(entity, sIdentifier, "*")) != INVALID_ENT_REFERENCE)
 		{
 			char sClassnameBuf[64];
-			GetEdictClassname(entity, sClassnameBuf, sizeof(sClassnameBuf));
+			GetEntityClassname(entity, sClassnameBuf, sizeof(sClassnameBuf));
 			if (strcmp(sClassnameBuf, "func_button", false) == 0)
 			{
 				int iOffset = FindDataMapInfo(entity, "m_bLocked");
